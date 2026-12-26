@@ -200,5 +200,55 @@
       ]
     }
   ],
-  "lineage": []
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1391364954,
+    "repository": "jumpstartscaling/jump-os-open-source",
+    "revision": "4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+    "tree": "bf9d08fc8b8afa97d09dc5de826938cdeffcdfe1",
+    "source": "https://github.com/jumpstartscaling/jump-os-open-source/tree/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+    "tracked_paths": 68,
+    "operations": [
+      {
+        "operation": "Find JumpOS guidance for a role",
+        "source": "https://github.com/jumpstartscaling/jump-os-open-source/blob/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src/server.ts#L29-L29",
+        "folder": "https://github.com/jumpstartscaling/jump-os-open-source/tree/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src",
+        "line": 29
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse 4cdeef39d34c26a21f08730c3f65bfacb74ac0bb^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only 4cdeef39d34c26a21f08730c3f65bfacb74ac0bb | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read find jumpos guidance for a role",
+        "command": "git show 4cdeef39d34c26a21f08730c3f65bfacb74ac0bb:examples/mcp-reference-server/src/server.ts | nl -ba | sed -n '27,31p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
 }
