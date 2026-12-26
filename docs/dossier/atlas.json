@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "repository": "jumpstartscaling/jump-os-open-source",
+  "repository_id": 1391364954,
+  "revision": "4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+  "scope": "Pinned repository source and inventory",
+  "owner": null,
+  "authority_state": "none",
+  "deployment_verified": false,
+  "atlas": [
+    {
+      "id": "op.1",
+      "kind": "operation",
+      "name": "Find JumpOS guidance for a role",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    },
+    {
+      "id": "asset",
+      "kind": "subsystem",
+      "name": "Assets and data",
+      "purpose": "The ledger classifies 2 paths under assets and data at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 2
+    },
+    {
+      "id": "cfg",
+      "kind": "subsystem",
+      "name": "Project and build definitions",
+      "purpose": "The ledger classifies 8 paths under project and build definitions at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 8
+    },
+    {
+      "id": "doc",
+      "kind": "subsystem",
+      "name": "Documentation",
+      "purpose": "The ledger classifies 41 paths under documentation at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 41
+    },
+    {
+      "id": "other",
+      "kind": "subsystem",
+      "name": "Other tracked objects",
+      "purpose": "The ledger classifies 4 paths under other tracked objects at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 4
+    },
+    {
+      "id": "test",
+      "kind": "subsystem",
+      "name": "Checks and examples",
+      "purpose": "The ledger classifies 12 paths under checks and examples at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 12
+    },
+    {
+      "id": "trace1",
+      "kind": "subsystem",
+      "name": "examples/mcp-reference-server/src/server.ts",
+      "purpose": "Use the reference MCP tool to select guidance for a role and optionally a specific component.",
+      "owner": "Pending review",
+      "entry": "examples/mcp-reference-server/src/server.ts",
+      "callers": "Caller identity unverified",
+      "dependencies": "Pinned source evidence",
+      "outputs": "See operation records",
+      "trace": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "path_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e.tree",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/jump-os-open-source/tree/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+      "claim": "The checked tree contains 68 tracked paths."
+    },
+    {
+      "id": "e.commit",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/jump-os-open-source/commit/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+      "claim": "The pinned commit names tree bf9d08fc8b8afa97d09dc5de826938cdeffcdfe1."
+    },
+    {
+      "id": "e.inventory",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/jump-os-open-source/tree/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+      "claim": "The coverage ledger groups all 68 tracked paths by subsystem at this revision."
+    },
+    {
+      "id": "e.1.code",
+      "kind": "source",
+      "repository": "jumpstartscaling/jump-os-open-source",
+      "revision": "4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+      "path": "examples/mcp-reference-server/src/server.ts",
+      "start_line": 29,
+      "end_line": 29,
+      "anchor": "result(guidanceFor(role, component))",
+      "url": "https://github.com/jumpstartscaling/jump-os-open-source/blob/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src/server.ts#L29-L29"
+    },
+    {
+      "id": "e.1.machine",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/jump-os-open-source/blob/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src/server.ts#L24",
+      "claim": "jump_get_guidance requires a role from the role list and accepts an optional component from the component list.",
+      "basis": "Pinned source or its documentation"
+    },
+    {
+      "id": "e.1.human",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/jump-os-open-source/blob/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src/server.ts#L27",
+      "claim": "Use the reference MCP tool to select guidance for a role and optionally a specific component.",
+      "basis": "Pinned source or its documentation"
+    }
+  ],
+  "relations": [
+    {
+      "id": "link.1",
+      "from": "trace1",
+      "to": "op.1",
+      "predicate": "CONTAINS",
+      "claim": "Find JumpOS guidance for a role",
+      "scope": "jumpstartscaling/jump-os-open-source@4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+      "limitation": "Pinned source only. Runtime unverified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "truth_class": "declared",
+      "authority_state": "none",
+      "harris_anchor_lane": "code-harris",
+      "source_revision": "4cdeef39d34c26a21f08730c3f65bfacb74ac0bb"
+    }
+  ],
+  "findings": [],
+  "boundaries": [
+    {
+      "source": "trace1",
+      "target": "Owner runtime or consuming service",
+      "contract": "jump_get_guidance requires a role from the role list and accepts an optional component from the component list.",
+      "gap": "The source establishes a candidate operation. Its running consumer and revision have not been verified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    }
+  ],
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1391364954,
+    "repository": "jumpstartscaling/jump-os-open-source",
+    "revision": "4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+    "tree": "bf9d08fc8b8afa97d09dc5de826938cdeffcdfe1",
+    "source": "https://github.com/jumpstartscaling/jump-os-open-source/tree/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb",
+    "tracked_paths": 68,
+    "operations": [
+      {
+        "operation": "Find JumpOS guidance for a role",
+        "source": "https://github.com/jumpstartscaling/jump-os-open-source/blob/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src/server.ts#L29-L29",
+        "folder": "https://github.com/jumpstartscaling/jump-os-open-source/tree/4cdeef39d34c26a21f08730c3f65bfacb74ac0bb/examples/mcp-reference-server/src",
+        "line": 29
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse 4cdeef39d34c26a21f08730c3f65bfacb74ac0bb^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only 4cdeef39d34c26a21f08730c3f65bfacb74ac0bb | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read find jumpos guidance for a role",
+        "command": "git show 4cdeef39d34c26a21f08730c3f65bfacb74ac0bb:examples/mcp-reference-server/src/server.ts | nl -ba | sed -n '27,31p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
+}
